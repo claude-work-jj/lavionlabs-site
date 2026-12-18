@@ -1,0 +1,42 @@
+비슷한 말 (thesaurus) data
+
+1) Korean: 국립국어원 한국어기초사전 (https://krdict.korean.go.kr/) and 표준국어대사전 (https://stdict.korean.go.kr/),
+   via https://github.com/spellcheck-ko/korean-dict-nikl. Lavion keeps only head words, short meanings,
+   and their 유의어/비슷한말 and 반대말 links. Licensed under Creative Commons Attribution-ShareAlike 2.0 Korea
+   (CC BY-SA 2.0 KR, https://creativecommons.org/licenses/by-sa/2.0/kr/). This derived list (thes-ko.tsv) is
+   shared under the same licence and is kept as a plain, unencrypted file.
+
+2) English: WordNet 3.0, Princeton University (https://wordnet.princeton.edu/). Lavion keeps synonym sets,
+   short glosses, antonyms and "similar to" links.
+
+WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by  
+Princeton University under the following license.  By obtaining, using  
+and/or copying this software and database, you agree that you have  
+read, understood, and will comply with these terms and conditions.:  
+  
+Permission to use, copy, modify and distribute this software and  
+database and its documentation for any purpose and without fee or  
+royalty is hereby granted, provided that you agree to comply with  
+the following copyright notice and statements, including the disclaimer,  
+and that the same appear on ALL copies of the software, database and  
+documentation, including modifications that you make for internal  
+use or for distribution.  
+  
+WordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.  
+  
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+OTHER RIGHTS.  
+  
+The name of Princeton University or Princeton may not be used in  
+advertising or publicity pertaining to distribution of the software  
+and/or database.  Title to copyright in this software, database and  
+any associated documentation shall at all times remain with  
+Princeton University and LICENSEE agrees to preserve same.  
