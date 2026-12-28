@@ -78,6 +78,7 @@ table{border-collapse:collapse;width:100%;margin:.6rem 0}th,td{border:1px solid 
 <tr><td>이름, 이메일, 비밀번호, 기기 목록, 로그인 정보</td><td>회원 탈퇴할 때까지. 탈퇴하면 바로 지움</td></tr>
 <tr><td>승인 코드를 적지 않은 가입 신청</td><td>1시간</td></tr>
 <tr><td>접속 주소와 로그인·메일 시도 기록(함부로 시도하는 접속 막기)</td><td>하루. 탈퇴해도 하루가 지나야 지움</td></tr>
+<tr><td>서버 오류 기록(오류가 난 요청의 접속 주소가 들어갈 수 있음)</td><td>30일. 서버 전체 사본에는 7일쯤 더 남을 수 있음</td></tr>
 <tr><td>처리 기록(이름과 이메일 없이 회원 번호, 기기를 구분하는 값, 한 일과 때)</td><td>탈퇴한 뒤에도 남음. 백업에서 되살리지 않기 위한 탈퇴 기록 포함</td></tr>
 <tr><td>서버 백업</td><td>날마다 만드는 백업은 14일, 서버 전체 사본은 최근 7개(7일치)만 둠. 그래서 지운 정보도 백업에는 길면 21일쯤 남았다가 없어짐. 탈퇴한 사람의 정보는 백업에서 되살리지 않음</td></tr>
 <tr><td>관리자가 회원 정보를 본 기록</td><td>1년 이상(법에 따른 접속 기록)</td></tr></table>
@@ -196,6 +197,7 @@ table{border-collapse:collapse;width:100%;margin:.6rem 0}th,td{border:1px solid 
 <tr><td>Name, email, password, device list, sign-in data</td><td>Until you delete your account; then erased at once</td></tr>
 <tr><td>Sign-up requests whose code was never entered</td><td>1 hour</td></tr>
 <tr><td>IP addresses and records of sign-in and email attempts (to stop break-in attempts)</td><td>One day, also after you delete the account</td></tr>
+<tr><td>Server error logs (may contain the IP address of a request that failed)</td><td>30 days, and up to about 7 more days in copies of the whole server</td></tr>
 <tr><td>Activity records (member number, device value, what was done and when; no name or email)</td><td>Remain after deletion, including the deletion record that stops data from coming back from a backup</td></tr>
 <tr><td>Server backups</td><td>Daily backups are kept 14 days, and only the latest 7 daily copies of the whole server are kept, so erased data can remain in backups for up to about 21 days. Data of deleted accounts is not restored from backups</td></tr>
 <tr><td>Records of an administrator viewing member data</td><td>1 year or longer (access records required by law)</td></tr></table>
